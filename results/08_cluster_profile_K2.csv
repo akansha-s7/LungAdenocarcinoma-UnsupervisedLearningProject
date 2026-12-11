@@ -1,0 +1,10 @@
+,cluster 1,cluster 2
+patients,240,215
+never smokers,15%,16%
+former smokers,57%,65%
+current smokers,28%,19%
+median purity,0.66,0.61
+median age,64.0,68.0
+male,48%,44%
+stage I,55%,53%
+stage III-IV,22%,19%

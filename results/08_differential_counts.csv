@@ -1,0 +1,9 @@
+comparison,data type,FDR < 0.05,higher (and large),lower (and large)
+cluster 1 vs rest,expression,10706,232,103
+cluster 1 vs rest,methylation,39706,7522,3699
+cluster 2 vs rest,expression,11063,165,328
+cluster 2 vs rest,methylation,42775,685,21824
+cluster 3 vs rest,expression,6039,51,52
+cluster 3 vs rest,methylation,38472,16847,209
+cluster 2 vs cluster 1,expression,11685,270,573
+cluster 2 vs cluster 1,methylation,35713,1403,17597

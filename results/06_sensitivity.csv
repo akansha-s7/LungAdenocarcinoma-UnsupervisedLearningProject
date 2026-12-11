@@ -1,0 +1,82 @@
+setting,method,k,ARI with main
+genes = 1000,combined_pca / kmeans,2,0.9650675335357266
+genes = 1000,combined_pca / kmeans,3,0.9541549527093104
+genes = 1000,combined_pca / kmeans,4,0.43966009894632735
+genes = 1000,snf / spectral,2,0.9133384346660713
+genes = 1000,snf / spectral,3,0.8686105299929286
+genes = 1000,snf / spectral,4,0.8270994084974699
+genes = 1000,umap / kmeans,2,0.9476029929003228
+genes = 1000,umap / kmeans,3,0.8408771316397488
+genes = 1000,umap / kmeans,4,0.5904210828337054
+genes = 5000,combined_pca / kmeans,2,0.9737425668356615
+genes = 5000,combined_pca / kmeans,3,0.9290566226740167
+genes = 5000,combined_pca / kmeans,4,0.897504285873128
+genes = 5000,snf / spectral,2,0.921638824523731
+genes = 5000,snf / spectral,3,0.8977652069542669
+genes = 5000,snf / spectral,4,0.8737375701071678
+genes = 5000,umap / kmeans,2,0.7993666865982298
+genes = 5000,umap / kmeans,3,0.6117755792381014
+genes = 5000,umap / kmeans,4,0.6008547694818532
+CpGs = 2000,combined_pca / kmeans,2,0.8075983592311807
+CpGs = 2000,combined_pca / kmeans,3,0.8720484586207257
+CpGs = 2000,combined_pca / kmeans,4,0.918506943444697
+CpGs = 2000,snf / spectral,2,0.9215206526369534
+CpGs = 2000,snf / spectral,3,0.920479062808475
+CpGs = 2000,snf / spectral,4,0.8995825085076478
+CpGs = 2000,umap / kmeans,2,0.2724036597371535
+CpGs = 2000,umap / kmeans,3,0.872138902146657
+CpGs = 2000,umap / kmeans,4,0.6298467971581989
+CpGs = 10000,combined_pca / kmeans,2,0.6010210951361312
+CpGs = 10000,combined_pca / kmeans,3,0.8973583111172807
+CpGs = 10000,combined_pca / kmeans,4,0.5205043418783121
+CpGs = 10000,snf / spectral,2,0.947420379394239
+CpGs = 10000,snf / spectral,3,0.907093964084349
+CpGs = 10000,snf / spectral,4,0.8621872512586606
+CpGs = 10000,umap / kmeans,2,0.8714420484944625
+CpGs = 10000,umap / kmeans,3,0.8531522199790301
+CpGs = 10000,umap / kmeans,4,0.8244539959302435
+PCs = 5,combined_pca / kmeans,2,0.9392748448352761
+PCs = 5,combined_pca / kmeans,3,0.9042211505397473
+PCs = 5,combined_pca / kmeans,4,0.5244070551733753
+PCs = 5,umap / kmeans,2,0.41324501527395835
+PCs = 5,umap / kmeans,3,0.7815713671156221
+PCs = 5,umap / kmeans,4,0.741475644600213
+PCs = 20,combined_pca / kmeans,2,1.0
+PCs = 20,combined_pca / kmeans,3,0.9671004793109691
+PCs = 20,combined_pca / kmeans,4,0.9417344756134758
+PCs = 20,umap / kmeans,2,0.8060934571687346
+PCs = 20,umap / kmeans,3,0.8591880833468462
+PCs = 20,umap / kmeans,4,0.8078310563150239
+SNF K = 10,snf / spectral,2,0.8960917377191988
+SNF K = 10,snf / spectral,3,0.48404629811544475
+SNF K = 10,snf / spectral,4,0.46827177779726864
+SNF K = 30,snf / spectral,2,0.9388635504503097
+SNF K = 30,snf / spectral,3,0.7827084079039405
+SNF K = 30,snf / spectral,4,0.8336537301040892
+SNF mu = 0.3,snf / spectral,2,0.9047862182395766
+SNF mu = 0.3,snf / spectral,3,0.506432295075392
+SNF mu = 0.3,snf / spectral,4,0.4868612937329776
+SNF mu = 0.8,snf / spectral,2,0.921638824523731
+SNF mu = 0.8,snf / spectral,3,0.8123195792366412
+SNF mu = 0.8,snf / spectral,4,0.7623179544169768
+UMAP neighbours = 10,umap / kmeans,2,0.9389774830604043
+UMAP neighbours = 10,umap / kmeans,3,0.8311965298084865
+UMAP neighbours = 10,umap / kmeans,4,0.6162688894409611
+UMAP neighbours = 30,umap / kmeans,2,0.9304695125236798
+UMAP neighbours = 30,umap / kmeans,3,0.9343055142979685
+UMAP neighbours = 30,umap / kmeans,4,0.8983416548484037
+UMAP seed 1,umap / kmeans,2,0.9823787348061219
+UMAP seed 1,umap / kmeans,3,0.9217765021564149
+UMAP seed 1,umap / kmeans,4,0.9154470272928437
+UMAP seed 2,umap / kmeans,2,0.9736223659820842
+UMAP seed 2,umap / kmeans,3,0.8963186884281272
+UMAP seed 2,umap / kmeans,4,0.6464830922751468
+UMAP seed 3,umap / kmeans,2,0.9649021048075106
+UMAP seed 3,umap / kmeans,3,0.8889138333402977
+UMAP seed 3,umap / kmeans,4,0.850359160211277
+UMAP seed 4,umap / kmeans,2,0.9649021048075106
+UMAP seed 4,umap / kmeans,3,0.8583101166311371
+UMAP seed 4,umap / kmeans,4,0.6201194045217407
+UMAP seed 5,umap / kmeans,2,0.9475697039746056
+UMAP seed 5,umap / kmeans,3,0.8956952744748398
+UMAP seed 5,umap / kmeans,4,0.9719818641334463

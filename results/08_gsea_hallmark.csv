@@ -1,0 +1,201 @@
+Term,NES,FDR q-val,comparison
+Coagulation,1.9954731128443848,0.0010904765051880244,cluster 1 vs rest
+Bile Acid Metabolism,1.9842475038840315,0.0005452382525940122,cluster 1 vs rest
+UV Response Dn,1.9824018734656992,0.00036349216839600817,cluster 1 vs rest
+KRAS Signaling Up,1.9455070938545622,0.0002726191262970061,cluster 1 vs rest
+Inflammatory Response,1.9158731696940297,0.00021809530103760488,cluster 1 vs rest
+Myogenesis,1.9144091778660546,0.00018174608419800408,cluster 1 vs rest
+Allograft Rejection,1.866953832751629,0.000623129431536014,cluster 1 vs rest
+KRAS Signaling Dn,1.7777799593380312,0.001908333884079043,cluster 1 vs rest
+p53 Pathway,1.7675260491816183,0.0020597889542440465,cluster 1 vs rest
+IL-6/JAK/STAT3 Signaling,1.7515072614097693,0.0020719053598572466,cluster 1 vs rest
+Complement,1.73614066910848,0.0022800872381204154,cluster 1 vs rest
+IL-2/STAT5 Signaling,1.7269442820321106,0.002180953010376049,cluster 1 vs rest
+Interferon Gamma Response,1.6433495481136398,0.005704030950214282,cluster 1 vs rest
+Apical Junction,1.535461937072604,0.016279256398878367,cluster 1 vs rest
+TNF-alpha Signaling via NF-kB,1.455467787278436,0.03416826382922477,cluster 1 vs rest
+Interferon Alpha Response,1.4202381740253527,0.04464138193113476,cluster 1 vs rest
+Hedgehog Signaling,1.3625255051056533,0.06940562227137897,cluster 1 vs rest
+Estrogen Response Early,1.3494841931614667,0.07221377745467362,cluster 1 vs rest
+heme Metabolism,1.3032108054761558,0.09997947747565993,cluster 1 vs rest
+Apical Surface,1.302097392067184,0.09574383715550855,cluster 1 vs rest
+Xenobiotic Metabolism,1.2608226970774088,0.1278973158227669,cluster 1 vs rest
+Apoptosis,1.2030053435420152,0.19207256625470887,cluster 1 vs rest
+TGF-beta Signaling,1.1916369156995577,0.20116920919620818,cluster 1 vs rest
+Adipogenesis,1.1416346677478482,0.27393678540744165,cluster 1 vs rest
+Notch Signaling,1.1352398835677384,0.2758033176921552,cluster 1 vs rest
+Fatty Acid Metabolism,1.0785079779966018,0.3793599995932955,cluster 1 vs rest
+Estrogen Response Late,1.0430370692731643,0.44729730722064337,cluster 1 vs rest
+Androgen Response,1.0348565899385493,0.4499383951584731,cluster 1 vs rest
+Epithelial Mesenchymal Transition,1.0080412500701568,0.49684365734652997,cluster 1 vs rest
+Wnt-beta Catenin Signaling,0.9611802666716195,0.5972539818914812,cluster 1 vs rest
+Pperoxisome,0.9601776462461467,0.5801686774214868,cluster 1 vs rest
+Pancreas Beta Cells,0.8897576351272273,0.7388659870464608,cluster 1 vs rest
+Angiogenesis,0.7364320943303154,0.9553565527724539,cluster 1 vs rest
+Cholesterol Homeostasis,-0.8532553254847062,0.820447867058466,cluster 1 vs rest
+Protein Secretion,-1.2201146597408559,0.10911376532576755,cluster 1 vs rest
+Reactive Oxygen Species Pathway,-1.260502791220092,0.08779342723004695,cluster 1 vs rest
+Hypoxia,-1.305532349229318,0.06416556895328808,cluster 1 vs rest
+UV Response Up,-1.6813410484430478,0.002252585797017857,cluster 1 vs rest
+PI3K/AKT/mTOR  Signaling,-1.6823021139801602,0.0024403012801026782,cluster 1 vs rest
+Spermatogenesis,-2.182734994994658,0.0,cluster 1 vs rest
+DNA Repair,-2.4282445823053953,0.0,cluster 1 vs rest
+Glycolysis,-2.4284659964535242,0.0,cluster 1 vs rest
+Mitotic Spindle,-2.5242090162486397,0.0,cluster 1 vs rest
+Oxidative Phosphorylation,-2.5714658899114258,0.0,cluster 1 vs rest
+Unfolded Protein Response,-2.777729595636613,0.0,cluster 1 vs rest
+mTORC1 Signaling,-3.0307955540650515,0.0,cluster 1 vs rest
+Myc Targets V2,-3.0399542769945396,0.0,cluster 1 vs rest
+G2-M Checkpoint,-3.800386845641237,0.0,cluster 1 vs rest
+Myc Targets V1,-3.837195150155273,0.0,cluster 1 vs rest
+E2F Targets,-4.0792102173627605,0.0,cluster 1 vs rest
+E2F Targets,3.8711821235462662,0.0,cluster 2 vs rest
+G2-M Checkpoint,3.642921247589863,0.0,cluster 2 vs rest
+Myc Targets V1,3.60374369545492,0.0,cluster 2 vs rest
+Oxidative Phosphorylation,2.9498646682110223,0.0,cluster 2 vs rest
+Myc Targets V2,2.866377806669348,0.0,cluster 2 vs rest
+mTORC1 Signaling,2.761196184212711,0.0,cluster 2 vs rest
+Unfolded Protein Response,2.555687036096593,0.0,cluster 2 vs rest
+Spermatogenesis,2.225672521624023,0.0,cluster 2 vs rest
+DNA Repair,2.1426215165826346,0.0,cluster 2 vs rest
+Mitotic Spindle,1.9883069166296874,0.0,cluster 2 vs rest
+Glycolysis,1.7117606384751756,0.002012515329706613,cluster 2 vs rest
+PI3K/AKT/mTOR  Signaling,1.4102610476852295,0.028287021023098505,cluster 2 vs rest
+UV Response Up,1.2517499799389953,0.09408509166378416,cluster 2 vs rest
+Reactive Oxygen Species Pathway,1.1715587090705502,0.1577308889657558,cluster 2 vs rest
+Fatty Acid Metabolism,1.1611180569118025,0.1581613436334986,cluster 2 vs rest
+Wnt-beta Catenin Signaling,0.9459547697913842,0.6054421768707483,cluster 2 vs rest
+Protein Secretion,-0.6114238745569941,0.9931037820311177,cluster 2 vs rest
+Cholesterol Homeostasis,-0.7614186577139931,0.9379105742742107,cluster 2 vs rest
+Androgen Response,-0.9616406789201205,0.5842503085150145,cluster 2 vs rest
+Xenobiotic Metabolism,-0.9741974456076969,0.5744350526134208,cluster 2 vs rest
+Adipogenesis,-0.988569817576649,0.5598793363499246,cluster 2 vs rest
+Estrogen Response Late,-0.9962928822892544,0.5612845572277622,cluster 2 vs rest
+Hypoxia,-0.9994006495772927,0.5744843391902216,cluster 2 vs rest
+Pperoxisome,-1.067228102635786,0.42997090055913584,cluster 2 vs rest
+Pancreas Beta Cells,-1.1259735128078716,0.3198114103091479,cluster 2 vs rest
+Estrogen Response Early,-1.1437801054293715,0.29719457013574657,cluster 2 vs rest
+Apical Surface,-1.2057410960470207,0.20087755381873026,cluster 2 vs rest
+TGF-beta Signaling,-1.2468853417304835,0.14962531075063043,cluster 2 vs rest
+Notch Signaling,-1.2771896615684841,0.12303204816573801,cluster 2 vs rest
+heme Metabolism,-1.3549622296326214,0.06428865252394664,cluster 2 vs rest
+KRAS Signaling Dn,-1.4179772277327956,0.03673385438091321,cluster 2 vs rest
+Hedgehog Signaling,-1.4517744527483145,0.025936911385827793,cluster 2 vs rest
+Angiogenesis,-1.5766502513468446,0.006398829928241693,cluster 2 vs rest
+Myogenesis,-1.6709378513913278,0.0017422024342439568,cluster 2 vs rest
+Bile Acid Metabolism,-1.6844814655141465,0.0012854792266556974,cluster 2 vs rest
+p53 Pathway,-1.7437889773642568,0.00038392979569450164,cluster 2 vs rest
+Epithelial Mesenchymal Transition,-1.7439998108636454,0.00041135335252982314,cluster 2 vs rest
+UV Response Dn,-1.8199362340969685,0.00012657026231686867,cluster 2 vs rest
+Apical Junction,-1.9074325008765323,6.855889208830385e-05,cluster 2 vs rest
+Coagulation,-1.9185847959144877,7.479151864178601e-05,cluster 2 vs rest
+Apoptosis,-1.92291316277726,8.227067050596462e-05,cluster 2 vs rest
+IL-2/STAT5 Signaling,-2.061600176052097,0.0,cluster 2 vs rest
+KRAS Signaling Up,-2.1791601897766677,0.0,cluster 2 vs rest
+Complement,-2.2243377995272544,0.0,cluster 2 vs rest
+TNF-alpha Signaling via NF-kB,-2.2844780777023086,0.0,cluster 2 vs rest
+IL-6/JAK/STAT3 Signaling,-2.2990332067548636,0.0,cluster 2 vs rest
+Inflammatory Response,-2.470961635496376,0.0,cluster 2 vs rest
+Interferon Alpha Response,-2.501947553807844,0.0,cluster 2 vs rest
+Allograft Rejection,-2.5941230985148147,0.0,cluster 2 vs rest
+Interferon Gamma Response,-2.6576507105313287,0.0,cluster 2 vs rest
+Interferon Gamma Response,3.327223910713344,0.0,cluster 3 vs rest
+Interferon Alpha Response,3.2215968837001516,0.0,cluster 3 vs rest
+Allograft Rejection,2.996819776599771,0.0,cluster 3 vs rest
+Inflammatory Response,2.6490767634868866,0.0,cluster 3 vs rest
+TNF-alpha Signaling via NF-kB,2.4694907390888696,0.0,cluster 3 vs rest
+IL-6/JAK/STAT3 Signaling,2.4286038701314547,0.0,cluster 3 vs rest
+Epithelial Mesenchymal Transition,2.3396445152960226,0.0,cluster 3 vs rest
+Apoptosis,2.2898423908632304,0.0,cluster 3 vs rest
+Complement,2.1952822109829273,0.0,cluster 3 vs rest
+G2-M Checkpoint,2.172609255771143,0.0,cluster 3 vs rest
+E2F Targets,2.1093442907169067,0.0,cluster 3 vs rest
+Apical Junction,2.0081615838136746,0.0,cluster 3 vs rest
+KRAS Signaling Up,1.9489839953071484,0.0,cluster 3 vs rest
+IL-2/STAT5 Signaling,1.9424761973970905,0.0,cluster 3 vs rest
+Mitotic Spindle,1.7924020110661338,0.0009476263116534924,cluster 3 vs rest
+Myc Targets V2,1.7656941696552062,0.0011549195673276936,cluster 3 vs rest
+Glycolysis,1.7580147763062806,0.0011705972085131377,cluster 3 vs rest
+Myc Targets V1,1.7198583493403488,0.0019742214826114425,cluster 3 vs rest
+p53 Pathway,1.6264413473515098,0.00553613266281777,cluster 3 vs rest
+Angiogenesis,1.6200824748051048,0.005401469976424906,cluster 3 vs rest
+Hypoxia,1.610728765442651,0.005821133057300024,cluster 3 vs rest
+Protein Secretion,1.5622883058647956,0.009497800078163412,cluster 3 vs rest
+Coagulation,1.5363950834718751,0.01180412775168372,cluster 3 vs rest
+mTORC1 Signaling,1.5158868715480054,0.013859034807932324,cluster 3 vs rest
+Cholesterol Homeostasis,1.51052411965104,0.014100679517403967,cluster 3 vs rest
+Apical Surface,1.4215893813698586,0.033950534973278004,cluster 3 vs rest
+PI3K/AKT/mTOR  Signaling,1.4011743290382765,0.03937913783982291,cluster 3 vs rest
+UV Response Dn,1.2912623155851721,0.09660711809338905,cluster 3 vs rest
+TGF-beta Signaling,1.221194584586153,0.15915220520373569,cluster 3 vs rest
+heme Metabolism,1.162464396625838,0.23254749687976703,cluster 3 vs rest
+DNA Repair,1.1602928620595832,0.22898931292246164,cluster 3 vs rest
+Reactive Oxygen Species Pathway,1.152301862175301,0.23493729198446814,cluster 3 vs rest
+Unfolded Protein Response,1.129313337315208,0.26503384980017897,cluster 3 vs rest
+Notch Signaling,1.1068376932427806,0.2955757951495673,cluster 3 vs rest
+UV Response Up,1.0878488193797298,0.32526596271569225,cluster 3 vs rest
+Estrogen Response Early,1.0877734086930408,0.31650718809226647,cluster 3 vs rest
+Estrogen Response Late,1.0607231627053535,0.3615834667006487,cluster 3 vs rest
+Hedgehog Signaling,0.984180942274537,0.5263814785889978,cluster 3 vs rest
+Adipogenesis,0.9682145046403178,0.5528670585181471,cluster 3 vs rest
+Androgen Response,0.9617681028191304,0.5551076480377201,cluster 3 vs rest
+Pperoxisome,0.8868335960667233,0.723131327139093,cluster 3 vs rest
+Myogenesis,-0.9907527446851312,0.47428625449045186,cluster 3 vs rest
+Pancreas Beta Cells,-1.2406409908189422,0.09938669880884855,cluster 3 vs rest
+Bile Acid Metabolism,-1.302224401085664,0.07146908678389109,cluster 3 vs rest
+Fatty Acid Metabolism,-1.3690466304554618,0.05048213272830403,cluster 3 vs rest
+Oxidative Phosphorylation,-1.3936256367312074,0.04815655133295519,cluster 3 vs rest
+Xenobiotic Metabolism,-1.4371705558968773,0.04339194554736245,cluster 3 vs rest
+Wnt-beta Catenin Signaling,-1.443712561494273,0.05473624503686897,cluster 3 vs rest
+Spermatogenesis,-1.474519104009369,0.0633862733976177,cluster 3 vs rest
+KRAS Signaling Dn,-1.6012240886348623,0.03786159954622802,cluster 3 vs rest
+E2F Targets,4.114678321703733,0.0,cluster 2 vs cluster 1
+Myc Targets V1,3.903401381332116,0.0,cluster 2 vs cluster 1
+G2-M Checkpoint,3.8987250342522155,0.0,cluster 2 vs cluster 1
+Myc Targets V2,3.1325139355122817,0.0,cluster 2 vs cluster 1
+mTORC1 Signaling,3.066536772629767,0.0,cluster 2 vs cluster 1
+Oxidative Phosphorylation,2.8198900154286224,0.0,cluster 2 vs cluster 1
+Unfolded Protein Response,2.722283505910162,0.0,cluster 2 vs cluster 1
+DNA Repair,2.4309184867048925,0.0,cluster 2 vs cluster 1
+Mitotic Spindle,2.378285552803252,0.0,cluster 2 vs cluster 1
+Spermatogenesis,2.2353941473467516,0.0,cluster 2 vs cluster 1
+Glycolysis,2.1247923676807696,0.0,cluster 2 vs cluster 1
+PI3K/AKT/mTOR  Signaling,1.6947870461293433,0.003597639008592546,cluster 2 vs cluster 1
+UV Response Up,1.4703781829400664,0.01843670706790663,cluster 2 vs cluster 1
+Reactive Oxygen Species Pathway,1.2837095171714936,0.07762393525928746,cluster 2 vs cluster 1
+Fatty Acid Metabolism,0.9785514739101192,0.6428112512732116,cluster 2 vs cluster 1
+Hypoxia,0.9652358474070418,0.648877614980804,cluster 2 vs cluster 1
+Protein Secretion,0.9244908292012928,0.7399606399011849,cluster 2 vs cluster 1
+Wnt-beta Catenin Signaling,0.849163196872713,0.886838691704319,cluster 2 vs cluster 1
+Cholesterol Homeostasis,0.7784829042887799,0.9342631042858263,cluster 2 vs cluster 1
+Androgen Response,-0.9050095352064993,0.6715900851303811,cluster 2 vs cluster 1
+Estrogen Response Late,-0.9551505156294489,0.5782859342410327,cluster 2 vs cluster 1
+Pperoxisome,-1.0105184371307538,0.4693320418234367,cluster 2 vs cluster 1
+TGF-beta Signaling,-1.0827022039379157,0.33442927349525625,cluster 2 vs cluster 1
+Xenobiotic Metabolism,-1.1106349263468678,0.2942135410916462,cluster 2 vs cluster 1
+Adipogenesis,-1.1129976367326095,0.30127086169463374,cluster 2 vs cluster 1
+Notch Signaling,-1.1735115980781379,0.21175604909095794,cluster 2 vs cluster 1
+Pancreas Beta Cells,-1.2170559111045491,0.16171415527566668,cluster 2 vs cluster 1
+Estrogen Response Early,-1.221731139975329,0.16295386426076916,cluster 2 vs cluster 1
+Angiogenesis,-1.2704669462630922,0.11511277883434608,cluster 2 vs cluster 1
+Apical Surface,-1.2821007469746943,0.10834461883150018,cluster 2 vs cluster 1
+heme Metabolism,-1.296814801778462,0.09985901119853909,cluster 2 vs cluster 1
+Epithelial Mesenchymal Transition,-1.4133309895562887,0.03654260123278629,cluster 2 vs cluster 1
+KRAS Signaling Dn,-1.5505157354361367,0.0092963092264862,cluster 2 vs cluster 1
+Apoptosis,-1.5902943161018777,0.006660042430915488,cluster 2 vs cluster 1
+Hedgehog Signaling,-1.6285225816024433,0.004318621263796762,cluster 2 vs cluster 1
+Bile Acid Metabolism,-1.7364533885290083,0.0009990063646373231,cluster 2 vs cluster 1
+p53 Pathway,-1.7405504646712417,0.0010108992975496722,cluster 2 vs cluster 1
+Apical Junction,-1.8212571195266245,0.00038423321716820117,cluster 2 vs cluster 1
+Myogenesis,-1.8827238519369445,6.9375441988703e-05,cluster 2 vs cluster 1
+IL-2/STAT5 Signaling,-1.9016853674696856,7.568230035131235e-05,cluster 2 vs cluster 1
+TNF-alpha Signaling via NF-kB,-1.9627574914670043,0.0,cluster 2 vs cluster 1
+UV Response Dn,-2.0395965026384317,0.0,cluster 2 vs cluster 1
+Coagulation,-2.099020084511936,0.0,cluster 2 vs cluster 1
+Interferon Alpha Response,-2.1242050517118565,0.0,cluster 2 vs cluster 1
+Complement,-2.1367501341570954,0.0,cluster 2 vs cluster 1
+IL-6/JAK/STAT3 Signaling,-2.137127435183864,0.0,cluster 2 vs cluster 1
+KRAS Signaling Up,-2.1536675592891332,0.0,cluster 2 vs cluster 1
+Inflammatory Response,-2.2646166669006864,0.0,cluster 2 vs cluster 1
+Interferon Gamma Response,-2.335553896836426,0.0,cluster 2 vs cluster 1
+Allograft Rejection,-2.353022139287498,0.0,cluster 2 vs cluster 1

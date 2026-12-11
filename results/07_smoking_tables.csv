@@ -1,0 +1,11 @@
+analysis,cluster,never,former,current
+K=2 (primary),1,34,134,66
+K=2 (primary),2,33,135,39
+K=3 (secondary),1,31,95,18
+K=3 (secondary),2,13,82,55
+K=3 (secondary),3,23,92,32
+"K=2, purity-adjusted",1,40,147,68
+"K=2, purity-adjusted",2,27,122,37
+"K=3, purity-adjusted",1,25,99,33
+"K=3, purity-adjusted",2,14,79,58
+"K=3, purity-adjusted",3,28,91,14

@@ -1,0 +1,5 @@
+analysis,n ever-smokers with pack-years,median pack-years by cluster,Kruskal-Wallis p
+K=2 (primary),309,"[40.0, 30.0]",0.06547867959445781
+K=3 (secondary),309,"[35.0, 40.0, 33.0]",0.38804980511957776
+"K=2, purity-adjusted",309,"[40.0, 30.0]",0.010976104612560045
+"K=3, purity-adjusted",309,"[30.0, 40.0, 30.0]",0.06246236194406403

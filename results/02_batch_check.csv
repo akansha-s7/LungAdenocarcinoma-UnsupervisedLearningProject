@@ -1,0 +1,11 @@
+data type,PC,variance explained,R2 by site
+expression,PC1,0.10100692,0.1425429
+expression,PC2,0.08667332,0.15626204
+expression,PC3,0.068933375,0.070537806
+expression,PC4,0.043089993,0.05600357
+expression,PC5,0.036702886,0.08319348
+methylation,PC1,0.26490042,0.06752831
+methylation,PC2,0.09224256,0.098053336
+methylation,PC3,0.03344385,0.098582625
+methylation,PC4,0.023803942,0.12140131
+methylation,PC5,0.021006815,0.10838866

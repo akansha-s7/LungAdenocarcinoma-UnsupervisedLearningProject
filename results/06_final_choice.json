@@ -1,0 +1,7 @@
+{
+  "method": "combined_pca / kmeans",
+  "k": 2,
+  "version": "original",
+  "median_resampling_ari": 0.956,
+  "rule": "min cluster >= 40, purity ARI >= 0.6, max median resampling ARI, ties within 0.05 -> smaller K"
+}
