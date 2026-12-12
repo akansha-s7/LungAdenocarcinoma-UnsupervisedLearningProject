@@ -5,6 +5,6 @@ combined_pca / kmeans,4,71,0.72,0.755,0.71,True
 snf / spectral,2,159,0.73,0.935,0.92,True
 snf / spectral,3,112,0.77,0.822,0.84,True
 snf / spectral,4,79,0.73,0.808,0.83,True
-umap / kmeans,2,168,0.84,0.841,0.94,True
-umap / kmeans,3,143,0.82,0.817,0.86,True
-umap / kmeans,4,88,0.57,0.632,0.74,False
+umap / kmeans,2,168,0.84,0.836,0.93,True
+umap / kmeans,3,143,0.82,0.81,0.87,True
+umap / kmeans,4,88,0.57,0.631,0.76,False
